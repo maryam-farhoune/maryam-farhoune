@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Maryam Farhoune, élève ingénieure en IA et Data Science">
-  <style>text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }</style>
-  <rect width="1200" height="260" rx="10" fill="#16243A"/>
-  <rect x="64" y="62" width="5" height="136" fill="#E79AB8"/>
-  <text x="96" y="104" font-size="50" font-weight="700" fill="#FFFFFF">Maryam Farhoune</text>
-  <text x="96" y="148" font-size="25" fill="#D5DEEA">Élève ingénieure en Intelligence Artificielle et Data Science</text>
-  <text x="96" y="192" font-size="21" fill="#F0B9CD">Recherche un stage PFE de 6 mois à partir de 2027</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif"><rect width="1200" height="270" rx="12" fill="#16243A"/><rect x="56" y="62" width="5" height="146" fill="#E79AB8"/><text x="86" y="108" font-size="50" font-weight="700" fill="#FFF">Maryam Farhoune</text><text x="86" y="155" font-size="25" fill="#D5DEEA">Élève ingénieure en IA et Data Science</text><text x="86" y="196" font-size="21" fill="#F0B9CD">EMSI Roudani, Casablanca</text><rect x="700" y="52" width="1" height="166" fill="#3B4D69"/><text x="850" y="82" font-size="30" font-weight="700" fill="#F0B9CD" text-anchor="end">2</text><text x="872" y="80" font-size="20" fill="#D5DEEA">stages au Groupe OCP</text><text x="850" y="144" font-size="30" font-weight="700" fill="#F0B9CD" text-anchor="end">6 mois</text><text x="872" y="142" font-size="20" fill="#D5DEEA">durée du PFE recherché</text><text x="850" y="206" font-size="30" font-weight="700" fill="#F0B9CD" text-anchor="end">2027</text><text x="872" y="204" font-size="20" fill="#D5DEEA">début du stage</text></svg>
