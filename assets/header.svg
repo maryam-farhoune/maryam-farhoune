@@ -1,80 +1,8 @@
-<svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
-  <defs>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FF8FC7" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#FF8FC7" stop-opacity="0"/>
-    </linearGradient>
-    <style>
-      text { font-family: 'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'Courier New', monospace; }
-      .bar   { font-size: 14px; fill: #B98AA3; }
-      .p     { font-size: 20px; fill: #FF6FA5; font-weight: 700; }
-      .path  { font-size: 20px; fill: #FFB3D9; font-weight: 700; }
-      .cmd   { font-size: 20px; fill: #F3E8EE; }
-      .flag  { font-size: 20px; fill: #D7B4EA; }
-      .name  { font-size: 46px; fill: #FFB6D9; font-weight: 800; }
-      .out   { font-size: 19px; fill: #E8C5D6; }
-      .ok    { font-size: 18px; fill: #FF8FC7; font-weight: 700; }
-      .key   { font-size: 18px; fill: #FF9EC4; }
-      .str   { font-size: 18px; fill: #F8C8DC; }
-      .warn  { font-size: 18px; fill: #FF6FA5; font-weight: 700; }
-      .l { opacity: 0; animation: show .01s linear forwards; }
-      .l1 { animation-delay: .3s; }  .l2 { animation-delay: 1.0s; }
-      .l3 { animation-delay: 1.6s; } .l4 { animation-delay: 2.3s; }
-      .l5 { animation-delay: 3.0s; } .l6 { animation-delay: 3.5s; }
-      .l7 { animation-delay: 4.0s; } .l8 { animation-delay: 4.6s; }
-      .cursor { animation: blink 1s steps(1) infinite; animation-delay: 4.6s; }
-      @keyframes show  { to { opacity: 1; } }
-      @keyframes blink { 0%,50% { opacity: 1; } 50.01%,100% { opacity: 0; } }
-    </style>
-  </defs>
-
-  <!-- window -->
-  <rect x="0" y="0" width="1200" height="400" rx="14" fill="#0D1117"/>
-  <rect x="0" y="0" width="1200" height="400" rx="14" fill="url(#glow)"/>
-  <rect x="0.5" y="0.5" width="1199" height="399" rx="14" fill="none" stroke="#5C2A40" stroke-width="2"/>
-  <path d="M14 0.5H1186a13.5 13.5 0 0 1 13.5 13.5V40H0.5V14A13.5 13.5 0 0 1 14 0.5Z" fill="#1A1219"/>
-  <line x1="0" y1="40" x2="1200" y2="40" stroke="#3A2230"/>
-  <circle cx="26" cy="20" r="7" fill="#FF8FAB"/>
-  <circle cx="50" cy="20" r="7" fill="#FFB3C6"/>
-  <circle cx="74" cy="20" r="7" fill="#FFD6E0"/>
-  <text x="600" y="25" text-anchor="middle" class="bar">maryam@emsi: ~/profile — zsh ♡</text>
-
-  <!-- $ whoami -->
-  <g class="l l1">
-    <text x="36" y="84"><tspan class="p">➜ </tspan><tspan class="path">~/profile </tspan><tspan class="cmd">whoami</tspan></text>
-  </g>
-  <g class="l l2"><text x="36" y="138" class="name">Maryam Farhoune</text></g>
-
-  <!-- $ cat role.txt -->
-  <g class="l l3">
-    <text x="36" y="182"><tspan class="p">➜ </tspan><tspan class="path">~/profile </tspan><tspan class="cmd">cat role.txt</tspan></text>
-  </g>
-  <g class="l l4"><text x="36" y="212" class="out">AI &amp; Data Science Engineering Student · EMSI · Casablanca</text></g>
-
-  <!-- $ python find_pfe.py -->
-  <g class="l l5">
-    <text x="36" y="256"><tspan class="p">➜ </tspan><tspan class="path">~/profile </tspan><tspan class="cmd">python find_pfe.py </tspan><tspan class="flag">--year 2027 --duration 6m</tspan></text>
-  </g>
-  <g class="l l6"><text x="36" y="286"><tspan class="ok">[✓] </tspan><tspan class="key">stack</tspan><tspan class="cmd">  = </tspan><tspan class="str">["ML", "Deep Learning", "GenAI", "Data Eng"]</tspan></text></g>
-  <g class="l l7"><text x="36" y="314"><tspan class="ok">[✓] </tspan><tspan class="key">status</tspan><tspan class="cmd"> = </tspan><tspan class="warn">"OPEN TO A 6-MONTH PFE INTERNSHIP"</tspan></text></g>
-
-  <!-- prompt + cursor -->
-  <g class="l l8">
-    <text x="36" y="358"><tspan class="p">➜ </tspan><tspan class="path">~/profile </tspan></text>
-    <rect class="cursor" x="172" y="341" width="12" height="22" fill="#FFB6D9"/>
-  </g>
-
-  <!-- side decoration: mini code minimap -->
-  <g opacity="0.55">
-    <rect x="1070" y="64"  width="90" height="4" rx="2" fill="#FF8FAB"/>
-    <rect x="1080" y="74"  width="70" height="4" rx="2" fill="#F8BBD0"/>
-    <rect x="1080" y="84"  width="50" height="4" rx="2" fill="#D7B4EA"/>
-    <rect x="1070" y="98"  width="80" height="4" rx="2" fill="#FF8FAB"/>
-    <rect x="1080" y="108" width="60" height="4" rx="2" fill="#FFB3C6"/>
-    <rect x="1080" y="118" width="75" height="4" rx="2" fill="#F8BBD0"/>
-    <rect x="1090" y="128" width="40" height="4" rx="2" fill="#E8C5D0"/>
-    <rect x="1070" y="142" width="65" height="4" rx="2" fill="#D7B4EA"/>
-    <rect x="1080" y="152" width="85" height="4" rx="2" fill="#F8BBD0"/>
-    <rect x="1080" y="162" width="55" height="4" rx="2" fill="#FFB3C6"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Maryam Farhoune, élève ingénieure en IA et Data Science">
+  <style>text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }</style>
+  <rect width="1200" height="260" rx="10" fill="#16243A"/>
+  <rect x="64" y="62" width="5" height="136" fill="#E79AB8"/>
+  <text x="96" y="104" font-size="50" font-weight="700" fill="#FFFFFF">Maryam Farhoune</text>
+  <text x="96" y="148" font-size="25" fill="#D5DEEA">Élève ingénieure en Intelligence Artificielle et Data Science</text>
+  <text x="96" y="192" font-size="21" fill="#F0B9CD">Recherche un stage PFE de 6 mois à partir de 2027</text>
 </svg>
