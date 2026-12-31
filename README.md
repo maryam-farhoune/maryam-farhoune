@@ -21,7 +21,7 @@
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-data-dark.svg"/><img src="./assets/exp-data-light.svg" width="400" alt="OCP · Data Science, Stage · juillet – août 2026. Maintenance prédictive de turbosoufflantes industrielles. Analyse des données de capteurs (FC, VC_g, RPM), détection d&#x27;anomalies non supervisée et application web de supervision. Technologies : Isolation Forest, LOF, React, FastAPI"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-dev-dark.svg"/><img src="./assets/exp-dev-light.svg" width="400" alt="OCP · Développement logiciel, Stage · juillet 2025. Plateforme collaborative interne. Développement full-stack d&#x27;une application web, de l&#x27;interface à la base de données. Technologies : Django, SQLite, HTML / CSS / JS"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-dev-dark.svg"/><img src="./assets/exp-dev-light.svg" width="400" alt="OCP · Développement logiciel, Stage · juillet 2025. Plateforme collaborative interne. Développement full-stack d&#x27;une application web, de l&#x27;interface à la base de données. Technologies : Django, SQLite, HTML5, CSS3, JavaScript"/></picture>
 </p>
 
 ## Projets principaux
@@ -50,12 +50,14 @@ Cliquez sur une carte pour ouvrir le dépôt.
 ## Compétences
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-ml-dark.svg"/><img src="./assets/skill-ml-light.svg" width="400" alt="Machine learning : Python, PyTorch, scikit-learn, XGBoost, Pandas, NumPy"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-genai-dark.svg"/><img src="./assets/skill-genai-light.svg" width="400" alt="IA générative : LangChain, LangGraph, RAG, Ollama, ChromaDB, PGVector"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-lang-dark.svg"/><img src="./assets/skill-lang-light.svg" width="400" alt="Langages : Python, Java, JavaScript, TypeScript, HTML5, CSS3"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-web-dark.svg"/><img src="./assets/skill-web-light.svg" width="400" alt="Frameworks web : FastAPI, Django, Spring, React, Next.js, Streamlit"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-ml-dark.svg"/><img src="./assets/skill-ml-light.svg" width="400" alt="Machine learning : PyTorch, scikit-learn, Pandas, NumPy, XGBoost"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-genai-dark.svg"/><img src="./assets/skill-genai-light.svg" width="400" alt="IA générative : LangChain, LangGraph, Ollama, ChromaDB, PGVector, RAG"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-data-dark.svg"/><img src="./assets/skill-data-light.svg" width="400" alt="Ingénierie des données : Spark, Kafka, Hadoop, Airflow, MinIO, SSIS, Great Expectations"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-db-dark.svg"/><img src="./assets/skill-db-light.svg" width="400" alt="Bases de données : PostgreSQL, SQL Server, MySQL, SQLite, MongoDB, Neo4j"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-dev-dark.svg"/><img src="./assets/skill-dev-light.svg" width="400" alt="Développement : FastAPI, Django, Spring, Java, React, Next.js, TypeScript"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-viz-dark.svg"/><img src="./assets/skill-viz-light.svg" width="400" alt="Visualisation et outils : Power BI, Metabase, Scrapy, BeautifulSoup, Docker, Linux, Git"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-viz-dark.svg"/><img src="./assets/skill-viz-light.svg" width="400" alt="Visualisation et collecte : Metabase, Scrapy, Power BI, BeautifulSoup"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-tools-dark.svg"/><img src="./assets/skill-tools-light.svg" width="400" alt="Outils : Docker, Linux, Git, Jupyter"/></picture>
 </p>
 
 ## Formation
