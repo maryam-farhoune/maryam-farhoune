@@ -20,7 +20,7 @@
 ## Expérience
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-data-dark.svg"/><img src="./assets/exp-data-light.svg" width="400" alt="OCP · Data Science, Stage · juillet – août 2026. Maintenance prédictive de turbosoufflantes industrielles. Analyse des données de capteurs (FC, VC_g, RPM), détection d&#x27;anomalies non supervisée et application web de supervision. Technologies : Isolation Forest, LOF, React, FastAPI"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-data-dark.svg"/><img src="./assets/exp-data-light.svg" width="400" alt="OCP · Data Science, Stage · juillet – août 2026. Maintenance prédictive de turbosoufflantes industrielles. Analyse des données de capteurs (FC, VC_g, RPM), détection d&#x27;anomalies (Isolation Forest, LOF) et application web de supervision. Technologies : Python, scikit-learn, React, FastAPI"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-dev-dark.svg"/><img src="./assets/exp-dev-light.svg" width="400" alt="OCP · Développement logiciel, Stage · juillet 2025. Plateforme collaborative interne. Développement full-stack d&#x27;une application web, de l&#x27;interface à la base de données. Technologies : Django, SQLite, HTML5, CSS3, JavaScript"/></picture>
 </p>
 
@@ -38,12 +38,12 @@ Cliquez sur une carte pour ouvrir le dépôt.
 <details>
 <summary><b>Autres projets</b></summary>
 
-| Projet | Description | Technologies |
-|:--|:--|:--|
-| **[Fine-tuning LoRA de Qwen2.5](https://github.com/maryam-farhoune/finetuning-lora-qwen-json)** | Adaptation d'un modèle de langage pour classer des tâches et répondre en JSON. | Qwen2.5, LoRA |
-| **[Modèles génératifs](https://github.com/maryam-farhoune/Modeles_Generatifs)** | Implémentation d'un autoencodeur et d'un VAE. | PyTorch |
-| **Recommandation de cosmétiques** | Recommandations personnalisées selon le type de peau, les ingrédients, le prix et les avis, sur 1 472 produits. | Python, Jupyter |
-| **Recommandation de destinations** | Application web de suggestions touristiques ; conception de l'architecture et de la base NoSQL. | Next.js, TypeScript, MongoDB |
+<p align="center">
+  <a href="https://github.com/maryam-farhoune/finetuning-lora-qwen-json"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-lora-dark.svg"/><img src="./assets/proj-lora-light.svg" width="400" alt="Fine-tuning LoRA de Qwen2.5 (Traitement du langage). Adaptation d&#x27;un modèle de langage pour classer des tâches et répondre uniquement en JSON. Technologies : Qwen2.5, PEFT / LoRA, PyTorch"/></picture></a>
+  <a href="https://github.com/maryam-farhoune/Modeles_Generatifs"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-gen-dark.svg"/><img src="./assets/proj-gen-light.svg" width="400" alt="Modèles génératifs (Deep learning). Implémentation d&#x27;un autoencodeur et d&#x27;un autoencodeur variationnel (VAE). Technologies : PyTorch, Jupyter"/></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-cosm-dark.svg"/><img src="./assets/proj-cosm-light.svg" width="400" alt="Recommandation de cosmétiques (Système de recommandation). Recommandations selon le type de peau, les ingrédients, le prix et les avis, sur 1 472 produits. Technologies : Python, Jupyter"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/proj-dest-dark.svg"/><img src="./assets/proj-dest-light.svg" width="400" alt="Recommandation de destinations (Application web). Suggestions touristiques selon les préférences ; conception de l&#x27;architecture et de la base NoSQL. Technologies : Next.js, TypeScript, MongoDB"/></picture>
+</p>
 
 </details>
 
@@ -53,7 +53,7 @@ Cliquez sur une carte pour ouvrir le dépôt.
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-lang-dark.svg"/><img src="./assets/skill-lang-light.svg" width="400" alt="Langages : Python, Java, JavaScript, TypeScript, HTML5, CSS3"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-web-dark.svg"/><img src="./assets/skill-web-light.svg" width="400" alt="Frameworks web : FastAPI, Django, Spring, React, Next.js, Streamlit"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-ml-dark.svg"/><img src="./assets/skill-ml-light.svg" width="400" alt="Machine learning : PyTorch, scikit-learn, Pandas, NumPy, XGBoost"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-genai-dark.svg"/><img src="./assets/skill-genai-light.svg" width="400" alt="IA générative : LangChain, LangGraph, Ollama, ChromaDB, PGVector, RAG"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-genai-dark.svg"/><img src="./assets/skill-genai-light.svg" width="400" alt="IA générative : LangChain, LangGraph, Ollama, ChromaDB, PGVector, Hugging Face"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-data-dark.svg"/><img src="./assets/skill-data-light.svg" width="400" alt="Ingénierie des données : Spark, Kafka, Hadoop, Airflow, MinIO, SSIS, Great Expectations"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-db-dark.svg"/><img src="./assets/skill-db-light.svg" width="400" alt="Bases de données : PostgreSQL, SQL Server, MySQL, SQLite, MongoDB, Neo4j"/></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skill-viz-dark.svg"/><img src="./assets/skill-viz-light.svg" width="400" alt="Visualisation et collecte : Metabase, Scrapy, Power BI, BeautifulSoup"/></picture>
